@@ -17,7 +17,7 @@ async def _(client, message):
     user_id = message.from_user.id
     buttons = BTN.START(message)
     msg = MSG.START(message)
-    pantek = "https://files.catbox.moe/7ggxo2.jpg"
+    pantek = "https://files.catbox.moe/lq6n8x.jpg"
 
     await bot.send_photo(
         user_id, 
@@ -91,7 +91,7 @@ async def _(client, callback_query):
         waktu = exp.strftime("%d-%m-%Y") if exp else "None"
         return await callback_query.edit_message_text(
             f"""
-<blockquote> ᴜꜱᴇʀʙᴏᴛ ᴘʀᴇᴍɪᴜᴍ ʙʏ piqz
+<blockquote> ᴜꜱᴇʀʙᴏᴛ ᴘʀᴇᴍɪᴜᴍ ʙʏ @PutriStecu01
    ꜱᴛᴀᴛᴜꜱ : ᴘʀᴇᴍɪᴜᴍ
    ᴘʀᴇꜰɪxᴇꜱ : {prefix[0]}
    ᴇxᴘɪʀᴇᴅ_ᴏɴ : {waktu}</b></blockquote>
@@ -320,9 +320,9 @@ async def _(client, callback_query):
     await bash("rm -rf *session*")
     await install_my_peer(new_client)
     try:
-        await new_client.join_chat("q1ngzs")
-        await new_client.join_chat("q1ngzs")
-        await new_client.join_chat("q1ngzs")
+        await new_client.join_chat("infoalwaysput")
+        await new_client.join_chat("testinight01")
+        await new_client.join_chat("PutriStecu01")
     except UserAlreadyParticipant:
         pass
 
